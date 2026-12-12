@@ -5,7 +5,7 @@ Prizes: 1st $3,000 / 2nd $2,000 / 3rd $1,250 USDC (+ API plans; 4th–5th plan o
 Results: 22 Dec 2026. One project, one track. Built 1–15 Dec 2026 (this repo: 12 Dec).
 
 ## Deadlines (WIB)
-- [ ] Analyst access form: Sun 13 Dec 06:59 WIB (12 Dec 23:59 UTC) — tally.so/r/4arjxO
+- [x] Analyst access form: claimed 12 Dec 16:46 WIB (deadline was Sun 13 Dec 06:59 WIB)
 - [ ] Project submission on Superteam Earn: Wed 16 Dec 06:59 WIB (15 Dec 23:59 UTC)
 
 ## Required by listing
@@ -17,7 +17,7 @@ Results: 22 Dec 2026. One project, one track. Built 1–15 Dec 2026 (this repo: 
 - [ ] CoinGecko attribution wherever data shown ✓ (memo + UI footer)
 
 ## Before submit
-- [ ] Analyst key received by email → test onchain pools/holders end-to-end
+- [x] Analyst key received by email 12 Dec 16:47 WIB, stored mode-600 in .private/ (gitignored); onchain tested 12 Dec ~18:53 WIB — BONK pools/info/top_holders all HTTP 200, $1.26M total reserve, score 83/100 with real FDV/liquidity flag; 5/5 scoring tests pass
 - [ ] Screenshots into README
 - [ ] Video recorded + uploaded
 - [ ] Repo pushed public (GitHub fahminurd93)

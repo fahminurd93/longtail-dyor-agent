@@ -12,8 +12,15 @@ Built for the CoinGecko × Superteam "Long Tail" hackathon (AI Agents track),
 
 ![LongTail DYOR Agent web UI](docs/screenshots/landing.png)
 
-<!-- TODO before submission: add result-page screenshots (risky + clean token)
-     next to the landing shot above; see DEMO-SCRIPT.md -->
+A listed token with deep liquidity scores high — BONK, 83/100 LOWER RISK
+(the one HIGH flag: FDV 132× its DEX liquidity):
+
+![BONK analysis — 83/100 LOWER RISK](docs/screenshots/result-bonk.png)
+
+A brand-new long-tail token scores low — SNOWFALL, 35/100 EXTREME RISK
+(not listed, $1.7k liquidity, pool created the same day, gt_score 38/100):
+
+![SNOWFALL analysis — 35/100 EXTREME RISK](docs/screenshots/result-risky.png)
 
 ## Quick start
 

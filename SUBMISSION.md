@@ -13,12 +13,14 @@ Results: 22 Dec 2026. One project, one track. Built 1–15 Dec 2026 (this repo: 
 - [ ] Public GitHub repo (push this directory; check no keys in history)
 - [ ] Demo video ≤3 min, anyone-with-link (see DEMO-SCRIPT.md)
 - [ ] README: setup + .env.example ✓, "How Coingecko API is used" ✓,
-      "How Solana is used" ✓, 2–4 screenshots/GIFs (TODO), built-from-1-Dec note ✓
+      "How Solana is used" ✓, 2–4 screenshots/GIFs ✓ (landing + BONK 83/100
+      + SNOWFALL 35/100 EXTREME, 13 Dec), built-from-1-Dec note ✓
 - [ ] CoinGecko attribution wherever data shown ✓ (memo + UI footer)
 
 ## Before submit
 - [x] Analyst key received by email 12 Dec 16:47 WIB, stored mode-600 in .private/ (gitignored); onchain tested 12 Dec ~18:53 WIB — BONK pools/info/top_holders all HTTP 200, $1.26M total reserve, score 83/100 with real FDV/liquidity flag; 5/5 scoring tests pass
-- [ ] Screenshots into README
+- [x] Screenshots into README (13 Dec: docs/screenshots/result-bonk.png,
+      result-risky.png; 5/5 scoring tests re-verified)
 - [ ] Video recorded + uploaded
 - [ ] Repo pushed public (GitHub fahminurd93)
 - [ ] Confirm whether submission burns 1 Superteam credit (account: 3 credits)

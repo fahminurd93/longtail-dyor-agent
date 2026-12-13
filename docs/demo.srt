@@ -1,0 +1,96 @@
+1
+00:00:00,790 --> 00:00:06,542
+Every day, hundreds of new Solana tokens launch. Checking one properly means five tabs:
+
+2
+00:00:06,542 --> 00:00:12,096
+price, liquidity, holders, mint authority. LongTail DYOR Agent does it in one paste,
+
+3
+00:00:12,096 --> 00:00:13,882
+grounded in CoinGecko data.
+
+4
+00:00:14,930 --> 00:00:20,447
+I paste a brand-new long-tail mint, SNOWFALL, launched today, and hit run. The agent
+
+5
+00:00:20,447 --> 00:00:25,899
+pulls CoinGecko's listed-coin record and thirty-day history, on-chain DEX pools and
+
+6
+00:00:25,899 --> 00:00:31,614
+total liquidity, top holders, and reads the mint account directly from Solana RPC. Then
+
+7
+00:00:31,614 --> 00:00:37,328
+it scores what it found: liquidity depth, authority status, pool age, turnover, listing
+
+8
+00:00:37,328 --> 00:00:40,941
+status. No opinions, just deductions, each one sourced.
+
+9
+00:00:45,130 --> 00:00:49,832
+The verdict: forty-five out of one hundred, high risk. Liquidity is about thirteen
+
+10
+00:00:49,832 --> 00:00:54,535
+hundred dollars, a critical flag. Twenty-four hour volume is forty-nine times that
+
+11
+00:00:54,535 --> 00:00:59,295
+liquidity, a wash-trading warning. The oldest pool was created today, and the token
+
+12
+00:00:59,295 --> 00:01:02,965
+isn't even listed on CoinGecko yet. Every flag names its source.
+
+13
+00:01:04,180 --> 00:01:09,462
+Now the same agent on an established token: Bonk. Same code path, no allowlist, no
+
+14
+00:01:09,462 --> 00:01:14,809
+special cases. While it runs, it is checking the listed record, thirty-day history,
+
+15
+00:01:14,809 --> 00:01:19,318
+every DEX pool, mint and freeze authorities, and holder concentration.
+
+16
+00:01:34,500 --> 00:01:39,901
+Authorities revoked, one point two six million dollars of DEX liquidity across Orca and
+
+17
+00:01:39,901 --> 00:01:45,302
+Meteora, market cap a hundred and sixty-seven million. Score: eighty-three, lower risk.
+
+18
+00:01:45,302 --> 00:01:50,269
+The one high flag is honest too: FDV is a hundred and thirty-three times its DEX
+
+19
+00:01:50,269 --> 00:01:53,621
+liquidity. The difference is the data, not my opinion.
+
+20
+00:01:55,020 --> 00:02:00,239
+And nothing here is a black box. Every figure links to the exact API call behind it,
+
+21
+00:02:00,239 --> 00:02:05,582
+with status and timestamp, so anyone can re-verify. Even the data gap is reported: the
+
+22
+00:02:05,582 --> 00:02:10,801
+public Solana RPC rate-limited the holder query, so it says missing, never invented.
+
+23
+00:02:12,180 --> 00:02:18,454
+CLI and web UI, zero dependencies, your CoinGecko key via environment. Public repo,
+
+24
+00:02:18,454 --> 00:02:23,064
+setup in the README. Data by CoinGecko. Not financial advice.
+

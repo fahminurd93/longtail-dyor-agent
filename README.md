@@ -10,7 +10,10 @@ invented.
 Built for the CoinGecko × Superteam "Long Tail" hackathon (AI Agents track),
 1–15 December 2026. Data by [CoinGecko](https://www.coingecko.com/en/api).
 
-<!-- Screenshots: add 2–4 PNGs/GIFs here before submission (see DEMO-SCRIPT.md) -->
+![LongTail DYOR Agent web UI](docs/screenshots/landing.png)
+
+<!-- TODO before submission: add result-page screenshots (risky + clean token)
+     next to the landing shot above; see DEMO-SCRIPT.md -->
 
 ## Quick start
 
